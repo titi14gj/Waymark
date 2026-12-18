@@ -1,0 +1,4 @@
+"NSLocationWhenInUseUsageDescription" = "位置情報の注入中にWaymarkをバックグラウンドで動作させ、システムの位置情報サービスによる購読を開始するために使用します。";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "位置情報の注入中にWaymarkをバックグラウンドで継続動作させ、システムによる一時停止で仮想位置情報が途切れるのを防ぐために使用します。";
+
+"CFBundleDisplayName" = "Waymark";

@@ -1,0 +1,460 @@
+/* Tabs & Common */
+"tab.location" = "地图";
+"tab.settings" = "设置";
+"tab.logs" = "实测";
+"common.alert.title" = "提示";
+"common.ok" = "确定";
+"common.cancel" = "取消";
+"common.close" = "关闭";
+"common.save" = "保存";
+"common.apply" = "应用";
+"common.delete" = "删除";
+"common.rename" = "重命名";
+"common.clear" = "清空";
+"common.retry" = "重试";
+"common.stop" = "停止";
+"common.restore" = "恢复";
+"common.enable" = "去开启";
+
+/* Appearance, Map Sources & Styles */
+"appearance.system" = "跟随系统";
+"appearance.light" = "浅色";
+"appearance.dark" = "深色";
+
+"map.source.apple" = "Apple 地图（系统默认）";
+"map.source.esri_street" = "全球街道图（Esri · WGS-84）";
+"map.source.osm" = "OpenStreetMap（开源 · WGS-84）";
+"map.source.esri_satellite" = "全球卫星图（Esri · WGS-84）";
+
+"map.source.apple.short" = "Apple 地图";
+"map.source.esri_street.short" = "全球街道";
+"map.source.osm.short" = "OSM 地图";
+"map.source.esri_satellite.short" = "全球卫星";
+
+"map.style.standard" = "标准";
+"map.style.satellite" = "卫星";
+"map.style.hybrid" = "混合";
+
+/* Settings */
+"settings.title" = "设置";
+"settings.section.location" = "定位";
+"settings.nmea_interval" = "更新间隔 %.1f 秒";
+"settings.duration" = "会话时长";
+"settings.duration.continuous" = "持续运行";
+"settings.duration.seconds" = "%d 秒";
+"settings.duration.hours" = "%d 小时";
+"settings.gcj02" = "GCJ-02 坐标纠偏";
+"settings.micro_jitter" = "自然微漂移（±0.6 米）";
+"settings.dynamic_island.title" = "后台定位指示器";
+"settings.dynamic_island.on_hint" = "在灵动岛或状态栏显示定位提示";
+"settings.dynamic_island.off_ready" = "已关闭应用内提示";
+"settings.dynamic_island.off_need_always" = "显示方式取决于系统定位权限";
+"settings.background_mode.title" = "定位权限";
+"settings.background_mode.always" = "始终允许";
+"settings.background_mode.upgrade_hint" = "前往系统设置管理定位权限";
+"settings.background_mode.action" = "去设置";
+"settings.background_mode.footer" = "需要在锁屏时持续定位，可在系统设置中将定位权限设为「始终」。";
+"settings.section.appearance" = "外观与地图";
+"settings.appearance" = "外观主题";
+"settings.language" = "应用语言";
+"settings.language.system" = "跟随系统";
+"settings.map_source" = "地图数据源";
+"settings.apple_map_style" = "Apple 地图样式";
+"settings.appearance.footer" = "更改地图来源不会修改已保存的坐标。";
+"settings.section.shortcuts" = "快捷指令";
+"settings.shortcuts.start_summary" = "从收藏中选择一个地点开始定位";
+"settings.shortcuts.stop_summary" = "停止模拟并检查真实位置";
+"settings.shortcuts.open_app" = "打开 Apple「快捷指令」";
+"settings.shortcuts.copy_prefs_title" = "复制系统定位页直达链接";
+"settings.shortcuts.copied" = "已复制";
+"settings.shortcuts.footer" = "在「快捷指令」中搜索 向标 来添加操作。";
+
+/* Map Picker */
+"map.search.placeholder" = "搜索地点或坐标";
+"map.search.clear" = "清空搜索";
+"map.search.manual" = "手动输入坐标";
+"map.menu.source" = "地图数据源";
+"map.menu.style" = "Apple 地图样式";
+"map.menu.coordinates" = "坐标";
+"map.menu.manual_input" = "手动输入经纬度";
+"map.pin.active" = "当前位置";
+"map.pin.pending" = "待更新位置";
+"map.unknown_place" = "未知地点";
+"map.selected_place" = "已选位置";
+"map.geocoding" = "正在解析地名…";
+"map.wgs84_coord" = "WGS-84 坐标";
+
+"map.status.confirmed" = "定位已生效";
+"map.status.pending_refresh" = "等待位置更新 · 已发送 %d 次";
+"map.status.switching" = "等待确认 · %d 次";
+"map.status.auth_refresh" = "等待位置更新";
+"map.status.auth_waking" = "正在获取位置";
+"map.status.connecting" = "正在启动定位…";
+"map.status.idle" = "就绪 · 选点后开始";
+
+"map.altitude.resolving" = "海拔解析中…";
+"map.altitude.value" = "海拔 %.1fm";
+
+"map.interrupted.title" = "上次定位会话意外中断";
+"map.interrupted.subtitle" = "恢复上次位置：%@";
+
+"map.stop_confirm.title" = "停止定位并恢复真实位置？";
+"map.stop_confirm.button" = "停止并恢复";
+"map.stop_confirm.message" = "停止后系统将逐步切回本机真实 GPS 位置。";
+
+"map.permission.denied" = "请在系统设置中允许定位";
+"map.permission.reduced" = "打开精确位置以核对坐标";
+"map.restored.notice" = "已恢复本机真实 GPS 定位";
+"map.last_error" = "上次错误：%@";
+
+"map.button.update_location" = "更新到此位置";
+"map.button.stop_restore" = "停止并恢复";
+"map.button.start" = "开始定位";
+
+"map.restore.banner.stale" = "模拟连接已断开，但系统仍在缓存上次定位（室内弱信号常见）。点击下方一键刷新定位服务即可立即恢复真实位置。";
+"map.restore.banner.button" = "一键刷新定位服务（恢复真实位置）";
+"map.restore.banner.working" = "已发送断开与失效报文，正在唤醒本机真实 GPS 恢复定位…";
+"map.restore.banner.refresh_now" = "立即刷新";
+
+"map.live.confirmed.title" = "模拟位置已确认";
+"map.live.confirmed.subtitle" = "Core Location 已返回软件模拟标记，坐标与目标匹配。";
+"map.live.waiting_sub.detail" = "等待开发者定位服务响应。";
+"map.live.pending_lock.detail" = "未确认目标位置，请点重试或查看实测与日志。";
+"map.live.pending_lock.distant_detail" = "暂未收到目标位置。请先点重试，再到实测页核对软件模拟标记。";
+"map.live.refresh_button" = "手动刷新指引";
+"map.live.connecting" = "正在通过本机回环连接开发者服务…";
+"map.live.waking_sub" = "正在启动模拟定位…";
+"map.live.injecting" = "已发送模拟坐标，正在核对位置…";
+"map.live.force_refresh" = "重试定位";
+
+"map.search.error.not_found" = "未找到匹配地点，可尝试换个关键词";
+"map.search.error.throttled" = "搜索过于频繁，请稍后再试";
+"map.search.error.network" = "搜索失败，请检查网络连接";
+
+/* Places Sheet */
+"places.title" = "收藏与路线";
+"places.picker" = "分类";
+"places.tab.favorites" = "收藏 (%d)";
+"places.tab.routes" = "路线 (%d)";
+"places.tab.recents" = "最近 (%d)";
+"places.save_current.header" = "收藏当前选中位置";
+"places.name.placeholder" = "输入名称";
+"places.favorites.header" = "已保存收藏";
+"places.favorites.empty" = "暂无收藏地点";
+"places.routes.save_current" = "收藏当前规划路线";
+"places.routes.header" = "已保存常用路线";
+"places.routes.empty" = "暂无收藏路线，在轨迹模式规划后可点击书签保存";
+"places.routes.running_hint" = "当前正在模拟定位，点击路线可停止当前会话并切换加载";
+"places.routes.switch_confirm.title" = "停止当前模拟并切换路线？";
+"places.routes.switch_confirm.action" = "停止并加载";
+"places.routes.switch_confirm.message" = "将停止当前定位模拟并加载预设路线「%@」。";
+"places.recents.header" = "最近使用（最多 30 条）";
+"places.recents.empty" = "暂无最近使用记录";
+"places.rename.title" = "重命名";
+"places.rename.placeholder" = "新名称";
+
+/* Mode & Trajectory Simulation */
+"mode.fixed" = "定点";
+"mode.route" = "轨迹";
+"route.creation.road" = "贴路规划";
+"route.creation.freehand" = "手绘轨迹";
+"route.freehand.banner" = "单指在地图上绘制轨迹（靠近起点松手自动闭合绕圈）";
+"route.freehand.continue_banner" = "从蓝色终点续画下一节（双指拖动/缩放地图，靠近绿色起点自动闭合）";
+"route.freehand.start_draw" = "开始手绘";
+"route.freehand.continue" = "续画";
+"route.freehand.redraw" = "重绘";
+"route.freehand.stop_draw" = "退出绘制";
+"route.freehand.done" = "完成";
+"route.freehand.drawing_title" = "正在手绘轨迹…";
+"route.freehand.drawn_distance" = "已绘 %@";
+"route.freehand.drawing_subtitle" = "单指在地图上描画路径，双指可缩放地图";
+"route.freehand.continue_subtitle" = "继续描画可续接末尾 · 双指移图/缩放";
+"route.presets.manage" = "全部";
+"route.freehand.empty_title" = "手绘自由轨迹";
+"route.freehand.empty_subtitle" = "适合操场绕圈跑步或公园环线，点击「开始手绘」直接描画";
+"route.freehand.ready_title" = "手绘轨迹 · %@";
+"route.freehand.ready_loop_title" = "手绘闭合轨迹 · %@";
+"route.freehand.ready_subtitle" = "%@ · 预计 %@";
+"route.search.placeholder" = "搜索添加起点、途经点或终点";
+"route.preset.walking" = "步行";
+"route.preset.running" = "跑步";
+"route.preset.cycling" = "骑行";
+"route.preset.driving" = "驾车";
+"route.loop.once" = "单次定格";
+"route.loop.round_trip" = "折返往返";
+"route.loop.closed" = "闭合循环";
+"route.realistic.short" = "拟真";
+"route.speed.label" = "移动速度";
+"route.pace.label" = "目标配速";
+"route.pace.target_short" = "目标 %@";
+"route.pace.sheet_title" = "自由调节配速";
+"route.speed.sheet_title" = "自由调节速度";
+"route.pace.custom_header" = "精确配速（每公里用时）";
+"route.pace.minutes" = "分钟";
+"route.pace.seconds" = "秒";
+"route.pace.presets_header" = "常用配速";
+"route.pace.kmh_header" = "按时速输入（km/h）";
+"route.button.start" = "开始模拟路线";
+"route.button.pause" = "暂停";
+"route.button.resume" = "继续";
+"route.pin.start" = "起点";
+"route.pin.end" = "终点";
+"route.pin.via" = "途经点 %d";
+"route.planning.calculating" = "正在沿道路规划轨迹…";
+"route.planning.empty_title" = "规划路线";
+"route.planning.empty_subtitle" = "点按地图或搜索添加起点和终点";
+"route.planning.need_end_title" = "已选起点 · 请点击地图添加终点";
+"route.planning.start_selected" = "起点：%@";
+"route.planning.ready_title" = "贴路轨迹 · %@";
+"route.planning.ready_subtitle" = "%d 个途经点 · 预计 %@";
+"route.notice.straight_fallback" = "当前区域无道路导航数据，已自动改用直线插值轨迹";
+"route.notice.partial_fallback" = "部分路段无道路数据，已自动使用直线衔接";
+"route.status.waiting_lock" = "等待锁定起点后发车…";
+"route.status.waiting_relock" = "系统脱锁/被拦截，已原地暂停等待重新锁定…";
+"route.status.moving" = "轨迹模拟运行中";
+"route.status.moving_lap" = "轨迹模拟中 · 第 %d 圈";
+"route.status.paused" = "轨迹已暂停（当前点定格）";
+"route.status.completed" = "已到达终点（定格停留）";
+"route.eta.done" = "已到达";
+"route.save.title" = "收藏常用路线";
+"route.save.placeholder" = "输入路线名称";
+"route.save.message" = "将保存当前贴路轨迹、模式与速度设置。";
+
+/* GPX Import & Export */
+"gpx.action.import" = "导入 GPX 轨迹";
+"gpx.action.import_short" = "导入 GPX";
+"gpx.action.export" = "导出 GPX 文件";
+"gpx.action.export_short" = "导出 GPX";
+"gpx.error.unreadable" = "无法读取所选 GPX 文件。";
+"gpx.error.too_large" = "GPX 文件体积超过 20 MB 限制。";
+"gpx.error.invalid_xml" = "GPX 文件格式无效：%@";
+"gpx.error.no_coordinates" = "该 GPX 文件中未找到有效坐标点。";
+"gpx.error.stop_session_first" = "请先停止当前轨迹模拟，再导入新的 GPX 文件。";
+
+/* Backup & Migration (JSON) */
+"settings.section.backup" = "数据管理";
+"settings.backup.footer" = "导入时会合并数据并跳过重复项。";
+"backup.action.export" = "导出收藏与路线（JSON 备份）";
+"backup.action.import" = "导入备份（JSON）";
+"backup.action.import_any" = "导入备份或 GPX 文件";
+"backup.export.summary" = "%d 个收藏 · %d 条路线";
+"backup.import.subtitle" = "支持 Reloc JSON 备份与标准 GPX 轨迹";
+"backup.import.success" = "导入完成：新增 %d 个收藏地点、%d 条路线。";
+"backup.import.success_with_updates" = "导入完成：新增 %d 个收藏地点、%d 条路线（更新 %d 项）。";
+"backup.error.unreadable" = "无法读取所选备份文件。";
+"backup.error.too_large" = "备份文件体积超过 20 MB 限制。";
+"backup.error.invalid_format" = "备份 JSON 格式无效：%@";
+"backup.error.empty" = "该备份文件中未包含有效的收藏或路线数据。";
+"backup.error.nothing_to_export" = "当前暂无可导出的收藏地点或常用路线。";
+
+/* Starter Favorites */
+"favorite.tokyo_station.name" = "东京站";
+"favorite.tokyo_station.subtitle" = "日本东京都千代田区";
+"favorite.taipei_101.name" = "台北 101";
+"favorite.taipei_101.subtitle" = "台北市信义区";
+
+/* Manual Coordinate Sheet */
+"manual.title" = "手动输入坐标";
+"manual.section.header" = "坐标与海拔";
+"manual.datum.label" = "坐标系";
+"manual.datum.wgs84" = "WGS-84（全球 GPS）";
+"manual.datum.gcj02" = "GCJ-02（高德/腾讯）";
+"manual.lat.placeholder" = "纬度 (-90 ~ 90)";
+"manual.lon.placeholder" = "经度 (-180 ~ 180)";
+"manual.alt.placeholder" = "海拔 (米，留空自动获取地形海拔)";
+"manual.footer.invalid" = "请输入合法的纬度（-90 ~ 90）、经度（-180 ~ 180）及海拔（-500 ~ 50000 米）。";
+"manual.footer.hint" = "全球标准 WGS-84 坐标；留空海拔将自动查询真实地形海拔，填入数值则会固定使用该海拔。";
+"manual.footer.gcj02_hint" = "将自动把中国大陆 GCJ-02（高德/腾讯/苹果国内地图）坐标无损反算为标准 WGS-84；境外与港澳台坐标保持原值不偏移。";
+"manual.favorite.header" = "保存到收藏（可选）";
+"manual.favorite.placeholder" = "地点名称";
+
+/* Protocol Logs & Telemetry */
+"logs.title" = "定位实测";
+"logs.category.all" = "全部";
+"logs.category.nmea" = "定位";
+"logs.category.errors" = "错误";
+"logs.events_count" = "%d 条事件";
+"logs.empty.title" = "暂无日志";
+"logs.empty.subtitle" = "开始定位后，可在这里查看连接记录。";
+"logs.search.prompt" = "搜索日志";
+"logs.telemetry.title" = "系统位置";
+"logs.telemetry.monitoring" = "正在获取位置";
+"logs.telemetry.idle" = "尚未开始实测";
+"logs.telemetry.start" = "开始实测";
+"logs.telemetry.coords" = "纬度 / 经度";
+"logs.telemetry.acc_alt" = "精度 / 海拔";
+"logs.telemetry.simulated" = "软件模拟";
+"logs.telemetry.accessory" = "外设来源";
+"logs.telemetry.hint" = "点击右上角「开始实测」，即可实时查看 iOS sourceInformation 中的软件模拟与外设定位标记。";
+
+/* PiP Location Refresh Guide */
+"pip.header" = "向标 · 一键触发定位";
+"pip.step_badge" = "步骤 %d/3 · 实时监测";
+"pip.preparing.headline" = "准备刷新定位服务…";
+"pip.preparing.subtitle" = "请按浮窗指引关闭再开启定位服务";
+"pip.step1.headline" = "① 关闭系统「定位服务」";
+"pip.step1.subtitle" = "关闭后将自动开始 7 秒倒计时，无需手动计时";
+"pip.step1.subtitle_seconds" = "关闭后将自动开始 %d 秒倒计时，无需手动计时";
+"pip.step1.distant_subtitle_seconds" = "关闭后自动倒数 %d 秒；远距离请确认设置内 Wi-Fi 已彻底关闭";
+"pip.step1.restore.subtitle" = "清空位置残留缓存，关闭后自动开始 7 秒倒计时";
+"pip.step2.headline" = "② 正在清空系统定位缓存";
+"pip.step2.restore.headline" = "② 正在清空位置残留缓存";
+"pip.step2.subtitle" = "请保持「定位服务」关闭，等待倒计时结束";
+"pip.step3.enable.headline" = "③ 请重新打开「定位服务」";
+"pip.step3.enable.subtitle" = "打开开关后 向标 将自动 锁定模拟位置";
+"pip.step3.restore.subtitle" = "打开开关后将立即切回本机真实 GPS";
+"pip.step3.reopened.headline" = "③ 系统已重新打开定位服务";
+"pip.step3.reopened.subtitle" = "正在极速锁定模拟位置，请稍候 1–2 秒…";
+"pip.step3.subscribed.headline" = "③ 系统已重新订阅模拟位置";
+"pip.step3.subscribed.subtitle" = "正在极速锁定目标坐标，请稍候 1–2 秒…";
+"pip.step3.retry_longer.headline" = "仍未锁定 · 请再关闭一次";
+"pip.step3.retry_longer.subtitle" = "直接再次关闭「定位服务」将倒数 %d 秒，并确认设置中 Wi-Fi 已关闭";
+"pip.step3.restoring.headline" = "③ 正在重新获取本机真实定位…";
+"pip.step3.restoring.subtitle" = "已重新打开定位服务，请稍候 1–2 秒";
+"pip.countdown.seconds" = "%d 秒";
+"pip.countdown.now" = "现在重新打开！";
+"pip.finish.succeeded.headline" = "模拟定位已 生效";
+"pip.finish.succeeded.message" = "已锁定「%@」，可返回任意 App 使用";
+"pip.finish.restored.headline" = "本机真实定位已恢复";
+"pip.finish.restored.message" = "已切回本机真实 GPS，可返回任意 App 使用";
+"pip.finish.cancelled.headline" = "定位刷新已取消";
+"pip.finish.stopped.message" = "定位会话已停止";
+
+/* Errors */
+"error.mfi_unavailable" = "请在配对页完成本机配对。";
+"error.virtual.no_framework" = "当前系统无法加载虚拟外设接口 CoreAccessories。";
+"error.virtual.no_client" = "当前系统没有兼容的 ACCTransportClient。";
+"error.virtual.incompatible_abi" = "虚拟外设接口不兼容：%@";
+"error.virtual.socketpair" = "虚拟外设 socketpair 失败：%s";
+"error.virtual.create_conn" = "系统未允许创建虚拟外设连接，请查看协议日志。";
+"error.virtual.create_endpoint" = "系统未允许创建或发布 iAP2 虚拟端点。";
+"error.virtual.no_detection" = "虚拟端点未返回 iAP2 检测响应。";
+
+/* App Intents & Shortcuts */
+"intent.error.permission_denied" = "向标 未获得系统定位权限，请先打开 向标 并在系统设置中设为「始终」允许。";
+"intent.entity.favorite" = "收藏地点";
+"intent.param.favorite" = "收藏地点";
+"intent.param.auto_jump_settings" = "自动跳转系统定位页";
+"intent.prompt.choose_favorite" = "请选择要定位的收藏地点";
+
+"intent.start_favorite.title" = "开始虚拟定位";
+"intent.start_favorite.desc" = "选择收藏地点并启动虚拟定位，同时拉起 7 秒刷新倒计时并跳转系统「定位服务」开关页清除缓存（同时输出 prefs: 链接）。";
+"intent.start_favorite.short" = "开始定位";
+"Locate ${place} and refresh cache" = "定位到 ${place} 并刷新缓存";
+
+"intent.stop.title" = "关闭虚拟定位";
+"intent.stop.desc" = "停止开发者定位模拟并检查真实位置。";
+"intent.stop.short" = "关闭定位";
+"Stop virtual location and refresh cache" = "关闭虚拟定位并刷新恢复";
+
+/* 虚拟摇杆 */
+"mode.joystick" = "摇杆";
+"joystick.button.start" = "开始摇杆漫游";
+"joystick.cruise.lock" = "锁定巡航";
+"joystick.cruise.locked" = "巡航中";
+"joystick.cruise.unlock" = "解除巡航";
+"joystick.idle.title" = "摇杆 · %@";
+"joystick.idle.subtitle" = "点击地图设定起点，启动后可 360° 推杆自由移动";
+"joystick.speed.label" = "摇杆速度";
+"joystick.status.waiting_lock" = "等待锁定起点后可推杆移动…";
+"joystick.status.cruising" = "摇杆巡航中（已锁定航向）";
+"joystick.status.moving" = "摇杆移动中";
+"joystick.status.ready" = "摇杆已就绪 · 拖动左侧摇杆移动";
+
+/* 轨迹目标里程 / 圈数 / 拟真停顿 / 中段起跑 */
+"route.goal.none" = "不限";
+"route.goal.distance" = "目标里程";
+"route.goal.laps" = "目标圈数";
+"route.goal.title" = "自动停止目标与停顿";
+"route.goal.mode.label" = "停止条件";
+"route.goal.section.header" = "自动停止条件";
+"route.goal.section.footer" = "达到目标累计里程或目标圈数后，自动在当前位置定格停止。";
+"route.goal.chip.none" = "目标：不限";
+"route.goal.chip.distance" = "目标 %.1f km";
+"route.goal.chip.laps" = "目标 %d 圈";
+"route.goal.distance.header" = "目标累计里程";
+"route.goal.distance.value" = "满 %.1f km 自动停止";
+"route.goal.laps.header" = "目标总圈数";
+"route.goal.laps.value" = "满 %d 圈自动停止";
+"route.goal.laps.short" = "%d 圈";
+"route.goal.laps.once_hint" = "请将循环模式切为「折返往返」或「闭合循环」以启用多圈目标。";
+"route.brief_stops.short" = "拟真停顿";
+"route.brief_stops.title" = "模拟红绿灯 / 短暂停顿";
+"route.brief_stops.subtitle" = "行进中随机短暂停留 4–15 秒，模拟等红绿灯或饮水";
+"route.start_progress.label" = "起跑位置";
+"route.status.brief_stop" = "拟真停顿中（红绿灯 / 停留）…";
+"route.status.moving_lap_goal" = "轨迹模拟中 · 第 %d/%d 圈";
+
+/* 远距离预警与防回弹代理规则 */
+"map.distant.warning" = "距当前位置 %@";
+"map.distant.rules_button" = "防回弹规则";
+"settings.refresh_countdown.title" = "刷新浮窗倒计时";
+"settings.refresh_countdown.auto" = "自动 (7s / 18s)";
+"settings.refresh_countdown.seconds" = "%d 秒";
+"route.action.reverse" = "反向路线";
+"settings.proxy_rules.title" = "远距离防回弹代理规则";
+"settings.proxy_rules.subtitle" = "Surge / 小火箭 / Loon 安全规则（不破坏地图）";
+"settings.shortcuts.route_summary" = "选择已收藏路线并直接启动轨迹模拟";
+"settings.shortcuts.coord_summary" = "支持直接传入任意经纬度（WGS-84 或 GCJ-02）联动自动化";
+
+"proxy_rules.title" = "防回弹代理规则";
+"proxy_rules.intro.title" = "稳定锁定远距离坐标（>15 km）";
+"proxy_rules.intro.body" = "仅屏蔽苹果 gs-loc Wi-Fi/基站辅助校验域名，可在不开启飞行模式的情况下大幅降低远距离回弹概率。";
+"proxy_rules.format.header" = "规则格式";
+"proxy_rules.format.label" = "代理软件";
+"proxy_rules.copy" = "一键复制规则";
+"proxy_rules.copied" = "已复制到剪贴板";
+"proxy_rules.export_file" = "导出模块 / 插件文件";
+"proxy_rules.warning.footer" = "仅屏蔽 gs-loc.apple.com 与 gs-loc-cn.apple.com。请勿整段屏蔽 ls.apple.com，否则会导致 Apple 地图底图、地点搜索与道路规划失效。";
+
+/* 收藏搜索、分组与完整编辑 */
+"places.search.placeholder" = "搜索收藏、分组或路线";
+"places.search.empty" = "未找到匹配项";
+"places.group.all" = "全部";
+"places.group.ungrouped" = "未分组";
+"places.action.edit" = "编辑";
+"places.edit.title" = "编辑收藏地点";
+"places.edit.section.basic" = "基本信息与分组";
+"places.edit.group.placeholder" = "分组标签（可选，如 打卡 / 跑步 / 游戏）";
+"places.edit.note.placeholder" = "备注（可选）";
+"places.edit.address.placeholder" = "地址 / 副标题";
+"places.action.copy_coords" = "复制坐标";
+"places.action.locate" = "选择此位置";
+"places.action.add_waypoint" = "设为途经点";
+"places.action.load_route" = "加载此路线";
+"places.action.add_favorite" = "加入收藏";
+"places.saved_badge" = "已收藏";
+"places.active_badge" = "当前";
+"places.gpx.import_subtitle" = "支持标准 GPX 1.0 / 1.1 轨迹与航点";
+
+/* 扩展快捷指令 */
+"intent.error.invalid_coordinate" = "坐标无效：纬度需在 -90~90，经度需在 -180~180 之间。";
+"intent.error.route_not_found" = "未找到对应的收藏路线，请先在 向标 中保存路线。";
+"intent.entity.route" = "收藏路线";
+"intent.param.route" = "收藏路线";
+"intent.param.show_refresh_guide" = "显示画中画刷新浮窗";
+"intent.param.latitude" = "纬度";
+"intent.param.longitude" = "经度";
+"intent.param.altitude" = "海拔（米）";
+"intent.param.place_name" = "地点名称";
+"intent.param.is_gcj02" = "输入为 GCJ-02（高德/腾讯坐标）";
+"intent.prompt.choose_route" = "请选择要模拟的收藏路线";
+"intent.start_route.title" = "开始收藏路线";
+"intent.start_route.desc" = "直接加载并启动一条已收藏的轨迹路线，可选弹出刷新浮窗并跳转系统定位服务页。";
+"intent.start_route.short" = "开始轨迹";
+"Start route ${route}" = "启动路线 ${route}";
+"intent.start_coord.title" = "指定坐标定位";
+"intent.start_coord.desc" = "按自定义经纬度（支持 WGS-84 与 GCJ-02）启动模拟定位，适合自动化与 NFC 联动。";
+"Locate at (${latitude}, ${longitude})" = "定位到坐标 (${latitude}, ${longitude})";
+
+/* DVT UI */
+"ui.connection" = "连接";
+"ui.favorite" = "添加到收藏";
+"ui.unfavorite" = "取消收藏";
+"ui.copyPlace" = "复制地点和坐标";
+"ui.more" = "更多操作";
+"ui.copyLogs" = "复制全部日志";
+"ui.clearLogs" = "清空日志";
+"ui.flagYes" = "是";
+"ui.flagNo" = "否";
+"ui.noResult" = "没有匹配的事件";

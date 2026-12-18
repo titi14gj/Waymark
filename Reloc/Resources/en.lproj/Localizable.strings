@@ -1,0 +1,460 @@
+/* Tabs & Common */
+"tab.location" = "Location";
+"tab.settings" = "Settings";
+"tab.logs" = "Diagnostics";
+"common.alert.title" = "Notice";
+"common.ok" = "OK";
+"common.cancel" = "Cancel";
+"common.close" = "Close";
+"common.save" = "Save";
+"common.apply" = "Apply";
+"common.delete" = "Delete";
+"common.rename" = "Rename";
+"common.clear" = "Clear";
+"common.retry" = "Retry";
+"common.stop" = "Stop";
+"common.restore" = "Resume";
+"common.enable" = "Open Settings";
+
+/* Appearance, Map Sources & Styles */
+"appearance.system" = "Follow System";
+"appearance.light" = "Light";
+"appearance.dark" = "Dark";
+
+"map.source.apple" = "Apple Maps (System Default)";
+"map.source.esri_street" = "Global Street (Esri · WGS-84)";
+"map.source.osm" = "OpenStreetMap (Open · WGS-84)";
+"map.source.esri_satellite" = "Global Satellite (Esri · WGS-84)";
+
+"map.source.apple.short" = "Apple Maps";
+"map.source.esri_street.short" = "Global Street";
+"map.source.osm.short" = "OSM";
+"map.source.esri_satellite.short" = "Satellite";
+
+"map.style.standard" = "Standard";
+"map.style.satellite" = "Satellite";
+"map.style.hybrid" = "Hybrid";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.section.location" = "Location Options";
+"settings.nmea_interval" = "NMEA Interval · %.1fs";
+"settings.duration" = "Session Duration";
+"settings.duration.continuous" = "Continuous";
+"settings.duration.seconds" = "%d sec";
+"settings.duration.hours" = "%d hr";
+"settings.gcj02" = "Mainland China GCJ-02 Offset";
+"settings.micro_jitter" = "Micro-Jitter (±0.6m GPS Drift)";
+"settings.dynamic_island.title" = "Dynamic Island Indicator";
+"settings.dynamic_island.on_hint" = "Shows blue location pill in Dynamic Island / status bar";
+"settings.dynamic_island.off_ready" = "Hidden (silent background location active)";
+"settings.dynamic_island.off_need_always" = "Requires Location permission set to \"Always\" to hide";
+"settings.background_mode.title" = "Background Mode";
+"settings.background_mode.always" = "Native Location Keep-Alive (No Audio)";
+"settings.background_mode.upgrade_hint" = "Set Location permission to \"Always\" for best long-run stability";
+"settings.background_mode.action" = "Settings";
+"settings.background_mode.footer" = "Runs purely on native iOS background location mode with zero silent audio playback or audio-session conflicts. For multi-hour screen-locked sessions, set Waymark's Location permission to \"Always\" in iOS Settings.";
+"settings.section.appearance" = "Map & Appearance";
+"settings.appearance" = "Appearance";
+"settings.language" = "Language";
+"settings.language.system" = "Follow System";
+"settings.map_source" = "Map Source";
+"settings.apple_map_style" = "Apple Maps Style";
+"settings.appearance.footer" = "Uses Apple Maps (MapKit) by default. Switch to Global Street, OpenStreetMap, or Global Satellite for pure international WGS-84 tiles.";
+"settings.section.shortcuts" = "Shortcuts";
+"settings.shortcuts.start_summary" = "Pick favorite → Start GPS → Jump to Location Services to clear cache";
+"settings.shortcuts.stop_summary" = "Stop GPS → Attach 7s PiP timer & jump to Location Services for real GPS";
+"settings.shortcuts.open_app" = "Open Apple Shortcuts";
+"settings.shortcuts.copy_prefs_title" = "Copy Location Services Deep-Link";
+"settings.shortcuts.copied" = "Copied";
+"settings.shortcuts.footer" = "Search Waymark in the Shortcuts app to add these two actions. To chain Shortcuts' own Open URL action instead, pass prefs:root=Privacy&path=LOCATION after Start Virtual Location.";
+
+/* Map Picker */
+"map.search.placeholder" = "Search place or lat, lon";
+"map.search.clear" = "Clear search";
+"map.search.manual" = "Enter coordinates manually";
+"map.menu.source" = "Map Source";
+"map.menu.style" = "Apple Maps Style";
+"map.menu.coordinates" = "Coordinates";
+"map.menu.manual_input" = "Enter Coordinates";
+"map.pin.active" = "Active Location";
+"map.pin.pending" = "Pending Location";
+"map.unknown_place" = "Unknown Place";
+"map.selected_place" = "Selected Location";
+"map.geocoding" = "Resolving address…";
+"map.wgs84_coord" = "WGS-84 Coordinate";
+
+"map.status.confirmed" = "Accessory GPS Active ✓";
+"map.status.pending_refresh" = "Refresh Needed · ACK %d";
+"map.status.switching" = "Locking GPS · ACK %d";
+"map.status.auth_refresh" = "Authenticated · Refresh Needed";
+"map.status.auth_waking" = "Authenticated · Subscribing…";
+"map.status.connecting" = "Starting Location…";
+"map.status.idle" = "Ready · Pick a Point";
+
+"map.altitude.resolving" = "Elevation…";
+"map.altitude.value" = "Alt %.1fm";
+
+"map.interrupted.title" = "Previous Session Interrupted";
+"map.interrupted.subtitle" = "Resume last location: %@";
+
+"map.stop_confirm.title" = "Stop simulation and restore real location?";
+"map.stop_confirm.button" = "Stop & Restore";
+"map.stop_confirm.message" = "After stopping, iOS will switch back to your device's real GPS location.";
+
+"map.permission.denied" = "Location permission is off; cannot trigger accessory subscription.";
+"map.permission.reduced" = "Precise Location is off; accessory GPS may fail to lock or drift.";
+"map.restored.notice" = "Restored device's real GPS location";
+"map.last_error" = "Last error: %@";
+
+"map.button.update_location" = "Update to Here";
+"map.button.stop_restore" = "Stop & Restore";
+"map.button.start" = "Start Location";
+
+"map.restore.banner.stale" = "Accessory disconnected, but iOS is still caching the previous location (common indoors). Tap below for a 1-tap refresh to restore real GPS.";
+"map.restore.banner.button" = "1-Tap Refresh Location Services (Restore)";
+"map.restore.banner.working" = "Disconnect & void NMEA sent. Waking internal GPS…";
+"map.restore.banner.refresh_now" = "Refresh Now";
+
+"map.live.confirmed.title" = "Accessory GPS Active";
+"map.live.confirmed.subtitle" = "Verified external source (isProducedByAccessory = true). Safe to switch apps.";
+"map.live.waiting_sub.detail" = "MFi auth succeeded, but iOS hasn't subscribed to accessory GPS yet. Tap below for a 1-tap refresh (with 7s PiP timer).";
+"map.live.pending_lock.detail" = "NMEA connected, but iOS is still holding its cached location. Tap below for a 1-tap refresh (with 7s PiP timer).";
+"map.live.pending_lock.distant_detail" = "Target is >15 km from your real location and blocked by iOS Wi-Fi/Cell screening (CLNmeaScreener). Tap refresh below; when using Airplane Mode, also turn Wi-Fi fully OFF in Settings → Wi-Fi (Control Center still scans), or use anti-snapback rules.";
+"map.live.refresh_button" = "1-Tap Refresh Location Services (PiP Guide)";
+"map.live.connecting" = "Creating local accessory channel & MFi auth…";
+"map.live.waking_sub" = "Authenticated. Waking system accessory GPS subscription…";
+"map.live.injecting" = "Streaming high-rate NMEA, waiting for system lock…";
+"map.live.force_refresh" = "Refresh";
+
+"map.search.error.not_found" = "No matching places found. Try another keyword.";
+"map.search.error.throttled" = "Too many searches. Please try again shortly.";
+"map.search.error.network" = "Search failed. Please check your network connection.";
+
+/* Places Sheet */
+"places.title" = "Saved & Routes";
+"places.picker" = "Category";
+"places.tab.favorites" = "Places (%d)";
+"places.tab.routes" = "Routes (%d)";
+"places.tab.recents" = "Recents (%d)";
+"places.save_current.header" = "Save Selected Location";
+"places.name.placeholder" = "Enter name";
+"places.favorites.header" = "Saved Places";
+"places.favorites.empty" = "No saved places yet";
+"places.routes.save_current" = "Save Current Route";
+"places.routes.header" = "Saved Routes";
+"places.routes.empty" = "No saved routes yet. Plan a route and tap the bookmark icon to save.";
+"places.routes.running_hint" = "Simulation active — tap a saved route to stop and switch.";
+"places.routes.switch_confirm.title" = "Stop Current Simulation & Switch?";
+"places.routes.switch_confirm.action" = "Stop & Load";
+"places.routes.switch_confirm.message" = "This will stop the active simulation and load \"%@\".";
+"places.recents.header" = "Recent Locations (Up to 30)";
+"places.recents.empty" = "No recent locations yet";
+"places.rename.title" = "Rename";
+"places.rename.placeholder" = "New name";
+
+/* Mode & Trajectory Simulation */
+"mode.fixed" = "Pin";
+"mode.route" = "Route";
+"route.creation.road" = "Road";
+"route.creation.freehand" = "Freehand";
+"route.freehand.banner" = "Draw on the map with 1 finger (release near start to close loop)";
+"route.freehand.continue_banner" = "Continue from the blue end dot (2 fingers pan/zoom; finish near green start to close loop)";
+"route.freehand.start_draw" = "Draw";
+"route.freehand.continue" = "Continue";
+"route.freehand.redraw" = "Redraw";
+"route.freehand.stop_draw" = "Cancel";
+"route.freehand.done" = "Done";
+"route.freehand.drawing_title" = "Drawing Freehand Route…";
+"route.freehand.drawn_distance" = "Drawn %@";
+"route.freehand.drawing_subtitle" = "Trace your loop or path on the map; pinch with 2 fingers to zoom";
+"route.freehand.continue_subtitle" = "Keep drawing to extend end · 2 fingers to pan/zoom";
+"route.presets.manage" = "All";
+"route.freehand.empty_title" = "Freehand Route Simulation";
+"route.freehand.empty_subtitle" = "Ideal for track ovals & park loops — tap Draw to sketch on the map";
+"route.freehand.ready_title" = "Freehand Route · %@";
+"route.freehand.ready_loop_title" = "Freehand Loop · %@";
+"route.freehand.ready_subtitle" = "%@ · Est. %@";
+"route.search.placeholder" = "Search to add start, stop, or destination";
+"route.preset.walking" = "Walk";
+"route.preset.running" = "Run";
+"route.preset.cycling" = "Cycle";
+"route.preset.driving" = "Drive";
+"route.loop.once" = "Stop at End";
+"route.loop.round_trip" = "Round Trip";
+"route.loop.closed" = "Loop";
+"route.realistic.short" = "Natural";
+"route.speed.label" = "Speed";
+"route.pace.label" = "Target Pace";
+"route.pace.target_short" = "Target %@";
+"route.pace.sheet_title" = "Custom Pace";
+"route.speed.sheet_title" = "Custom Speed";
+"route.pace.custom_header" = "Exact Pace (per km)";
+"route.pace.minutes" = "Minutes";
+"route.pace.seconds" = "Seconds";
+"route.pace.presets_header" = "Quick Pace Presets";
+"route.pace.kmh_header" = "Direct Speed (km/h)";
+"route.button.start" = "Start Route Simulation";
+"route.button.pause" = "Pause";
+"route.button.resume" = "Resume";
+"route.pin.start" = "Start";
+"route.pin.end" = "Finish";
+"route.pin.via" = "Stop %d";
+"route.planning.calculating" = "Routing along roads…";
+"route.planning.empty_title" = "Road Route Simulation";
+"route.planning.empty_subtitle" = "Tap the map or search above to add start & end stops";
+"route.planning.need_end_title" = "Start Set · Tap Map for Destination";
+"route.planning.start_selected" = "Start: %@";
+"route.planning.ready_title" = "Road Route · %@";
+"route.planning.ready_subtitle" = "%d stops · Est. %@";
+"route.notice.straight_fallback" = "Road routing unavailable here; fell back to straight interpolation";
+"route.notice.partial_fallback" = "Some segments fell back to straight interpolation";
+"route.status.waiting_lock" = "Waiting for start-point lock…";
+"route.status.waiting_relock" = "System lock lost — holding position until relocked…";
+"route.status.moving" = "Simulating Route";
+"route.status.moving_lap" = "Simulating · Lap %d";
+"route.status.paused" = "Route Paused (Holding Position)";
+"route.status.completed" = "Arrived at Destination (Holding)";
+"route.eta.done" = "Arrived";
+"route.save.title" = "Save Route";
+"route.save.placeholder" = "Route name";
+"route.save.message" = "Saves the planned road geometry, preset, speed, and loop mode.";
+
+/* GPX Import & Export */
+"gpx.action.import" = "Import GPX File";
+"gpx.action.import_short" = "Import GPX";
+"gpx.action.export" = "Export GPX File";
+"gpx.action.export_short" = "GPX";
+"gpx.error.unreadable" = "Unable to read the selected GPX file.";
+"gpx.error.too_large" = "GPX file exceeds the 20 MB size limit.";
+"gpx.error.invalid_xml" = "Invalid GPX XML format: %@";
+"gpx.error.no_coordinates" = "No valid coordinates found in this GPX file.";
+"gpx.error.stop_session_first" = "Stop the active route simulation before importing a GPX file.";
+
+/* Backup & Migration (JSON) */
+"settings.section.backup" = "Backup & Migration";
+"settings.backup.footer" = "Export all saved places and routes as a JSON backup for device transfer or sharing. Importing merges items safely without duplicates; you can also import GPX tracks directly here.";
+"backup.action.export" = "Export Places & Routes (JSON)";
+"backup.action.import" = "Import Backup (JSON)";
+"backup.action.import_any" = "Import Backup or GPX";
+"backup.export.summary" = "%d places · %d routes";
+"backup.import.subtitle" = "Supports Reloc JSON backups & GPX files";
+"backup.import.success" = "Import complete: added %d places and %d routes.";
+"backup.import.success_with_updates" = "Import complete: added %d places and %d routes (%d updated).";
+"backup.error.unreadable" = "Unable to read the selected backup file.";
+"backup.error.too_large" = "Backup file exceeds the 20 MB size limit.";
+"backup.error.invalid_format" = "Invalid backup JSON format: %@";
+"backup.error.empty" = "No valid places or routes found in this backup file.";
+"backup.error.nothing_to_export" = "No saved places or routes available to export yet.";
+
+/* Starter Favorites */
+"favorite.tokyo_station.name" = "Tokyo Station";
+"favorite.tokyo_station.subtitle" = "Chiyoda City, Tokyo, Japan";
+"favorite.taipei_101.name" = "Taipei 101";
+"favorite.taipei_101.subtitle" = "Xinyi District, Taipei";
+
+/* Manual Coordinate Sheet */
+"manual.title" = "Enter Coordinates";
+"manual.section.header" = "Coordinates & Altitude";
+"manual.datum.label" = "Coordinate System";
+"manual.datum.wgs84" = "WGS-84 (GPS / Global)";
+"manual.datum.gcj02" = "GCJ-02 (China Maps)";
+"manual.lat.placeholder" = "Latitude (-90 ~ 90)";
+"manual.lon.placeholder" = "Longitude (-180 ~ 180)";
+"manual.alt.placeholder" = "Altitude (m, blank for auto elevation)";
+"manual.footer.invalid" = "Enter valid latitude (-90 ~ 90), longitude (-180 ~ 180), and altitude (-500 ~ 50000 m).";
+"manual.footer.hint" = "WGS-84 global GPS standard. Leave altitude blank to fetch terrain elevation automatically.";
+"manual.footer.gcj02_hint" = "Converts Mainland China GCJ-02 (Amap/Tencent) coordinates to WGS-84 automatically; overseas coordinates remain unchanged.";
+"manual.favorite.header" = "Save to Favorites (Optional)";
+"manual.favorite.placeholder" = "Place name";
+
+/* Protocol Logs & Telemetry */
+"logs.title" = "Telemetry & Logs";
+"logs.category.all" = "All";
+"logs.category.nmea" = "DVT";
+"logs.category.errors" = "Errors";
+"logs.events_count" = "%d events";
+"logs.empty.title" = "No Protocol Events";
+"logs.empty.subtitle" = "Start a location session to inspect live iAP2 handshakes and NMEA streams.";
+"logs.search.prompt" = "Filter events (e.g. FFFA / acknowledged)";
+"logs.telemetry.title" = "Live CoreLocation Telemetry";
+"logs.telemetry.monitoring" = "Reading live location source reported by iOS";
+"logs.telemetry.idle" = "Verify whether iOS recognizes external GPS";
+"logs.telemetry.start" = "Monitor";
+"logs.telemetry.coords" = "Lat / Lon";
+"logs.telemetry.acc_alt" = "Accuracy / Alt";
+"logs.telemetry.simulated" = "Software Sim";
+"logs.telemetry.accessory" = "Accessory";
+"logs.telemetry.hint" = "Tap \"Monitor\" above to inspect iOS sourceInformation flags in real time.";
+
+/* PiP Location Refresh Guide */
+"pip.header" = "Waymark · Location Refresh";
+"pip.step_badge" = "Step %d/3 · Live";
+"pip.preparing.headline" = "Preparing Location Refresh…";
+"pip.preparing.subtitle" = "Follow the floating guide to toggle Location Services";
+"pip.step1.headline" = "① Turn OFF Location Services";
+"pip.step1.subtitle" = "A 7-second countdown starts automatically once off";
+"pip.step1.subtitle_seconds" = "A %ds countdown starts automatically once turned off";
+"pip.step1.distant_subtitle_seconds" = "Auto %ds timer; for >15 km ensure Wi-Fi is OFF in Settings";
+"pip.step1.restore.subtitle" = "Clears accessory cache; 7s countdown starts automatically";
+"pip.step2.headline" = "② Clearing System Location Cache";
+"pip.step2.restore.headline" = "② Clearing Accessory Cache";
+"pip.step2.subtitle" = "Keep Location Services OFF until the timer finishes";
+"pip.step3.enable.headline" = "③ Turn ON Location Services";
+"pip.step3.enable.subtitle" = "Waymark will lock accessory GPS automatically";
+"pip.step3.restore.subtitle" = "iOS will switch back to real GPS immediately";
+"pip.step3.reopened.headline" = "③ Location Services Re-enabled";
+"pip.step3.reopened.subtitle" = "Locking accessory GPS, please wait 1–2s…";
+"pip.step3.subscribed.headline" = "③ Accessory GPS Subscribed";
+"pip.step3.subscribed.subtitle" = "Locking target coordinates, please wait 1–2s…";
+"pip.step3.retry_longer.headline" = "Still Locking · Toggle OFF Again";
+"pip.step3.retry_longer.subtitle" = "Turn Location Services OFF again for %ds & verify Wi-Fi is OFF in Settings";
+"pip.step3.restoring.headline" = "③ Acquiring Real GPS…";
+"pip.step3.restoring.subtitle" = "Location Services re-enabled, please wait 1–2s";
+"pip.countdown.seconds" = "%d s";
+"pip.countdown.now" = "Turn ON Now!";
+"pip.finish.succeeded.headline" = "Accessory GPS Active";
+"pip.finish.succeeded.message" = "Locked \"%@\". Safe to switch to any app.";
+"pip.finish.restored.headline" = "Real GPS Restored";
+"pip.finish.restored.message" = "Switched back to device GPS. Safe to switch apps.";
+"pip.finish.cancelled.headline" = "Location Refresh Cancelled";
+"pip.finish.stopped.message" = "Location session stopped";
+
+/* Errors */
+"error.mfi_unavailable" = "Bundled accessory authentication component is unavailable. Please reinstall the app.";
+"error.virtual.no_framework" = "Unable to load CoreAccessories on this iOS version.";
+"error.virtual.no_client" = "No compatible ACCTransportClient found on this iOS version.";
+"error.virtual.incompatible_abi" = "Incompatible virtual accessory interface: %@";
+"error.virtual.socketpair" = "Virtual accessory socketpair failed: %s";
+"error.virtual.create_conn" = "System denied creating virtual accessory connection. Check protocol logs.";
+"error.virtual.create_endpoint" = "System denied creating or publishing iAP2 virtual endpoint.";
+"error.virtual.no_detection" = "Virtual endpoint did not return iAP2 detection response.";
+
+/* App Intents & Shortcuts */
+"intent.error.permission_denied" = "Waymark does not have Location permission. Open Waymark and set Location access to \"Always\" in iOS Settings.";
+"intent.entity.favorite" = "Saved Place";
+"intent.param.favorite" = "Saved Place";
+"intent.param.auto_jump_settings" = "Auto-Jump to Location Services";
+"intent.prompt.choose_favorite" = "Which saved place would you like to locate?";
+
+"intent.start_favorite.title" = "Start Virtual Location";
+"intent.start_favorite.desc" = "Pick a favorite, start virtual GPS, launch the 7s PiP refresh timer, and jump to iOS Location Services to clear cache (also outputs prefs: URL).";
+"intent.start_favorite.short" = "Start Location";
+"Locate ${place} and refresh cache" = "Locate ${place} and refresh cache";
+
+"intent.stop.title" = "Stop Virtual Location";
+"intent.stop.desc" = "Disconnect the virtual accessory, launch the 7s restore PiP timer, and jump straight to iOS Location Services to clear residual cache.";
+"intent.stop.short" = "Stop Location";
+"Stop virtual location and refresh cache" = "Stop virtual location and refresh cache";
+
+/* Joystick (Free-Roam) */
+"mode.joystick" = "Joystick";
+"joystick.button.start" = "Start Joystick Mode";
+"joystick.cruise.lock" = "Lock Cruise";
+"joystick.cruise.locked" = "Cruising";
+"joystick.cruise.unlock" = "Stop Cruise";
+"joystick.idle.title" = "Joystick · %@";
+"joystick.idle.subtitle" = "Tap map to pick starting point, then start to steer 360°";
+"joystick.speed.label" = "Joystick Speed";
+"joystick.status.waiting_lock" = "Waiting for starting-point lock…";
+"joystick.status.cruising" = "Joystick Cruising (Heading Locked)";
+"joystick.status.moving" = "Joystick Moving";
+"joystick.status.ready" = "Joystick Ready · Drag Pad to Move";
+
+/* Route Goals, Brief Stops & Mid-Route Start */
+"route.goal.none" = "Unlimited";
+"route.goal.distance" = "Distance";
+"route.goal.laps" = "Laps";
+"route.goal.title" = "Stop Goal & Stops";
+"route.goal.mode.label" = "Auto-Stop Goal";
+"route.goal.section.header" = "Auto-Stop Condition";
+"route.goal.section.footer" = "Automatically stops and holds position once the target cumulative distance or lap count is reached.";
+"route.goal.chip.none" = "Goal: Off";
+"route.goal.chip.distance" = "Goal %.1f km";
+"route.goal.chip.laps" = "Goal %d laps";
+"route.goal.distance.header" = "Target Distance";
+"route.goal.distance.value" = "Stop at %.1f km";
+"route.goal.laps.header" = "Target Lap Count";
+"route.goal.laps.value" = "Stop after %d laps";
+"route.goal.laps.short" = "%d laps";
+"route.goal.laps.once_hint" = "Switch loop mode to Round Trip or Loop for multi-lap goals.";
+"route.brief_stops.short" = "Stops";
+"route.brief_stops.title" = "Realistic Brief Stops";
+"route.brief_stops.subtitle" = "Occasional 4–15s pauses simulating traffic lights or water breaks";
+"route.start_progress.label" = "Start At";
+"route.status.brief_stop" = "Brief Pause (Traffic / Break)…";
+"route.status.moving_lap_goal" = "Simulating · Lap %d/%d";
+
+/* Distant Location Warning & Anti-Snapback Proxy Rules */
+"map.distant.warning" = "%@ from real GPS (>15 km): longer refresh or anti-snapback proxy rules recommended.";
+"map.distant.rules_button" = "Proxy Rules";
+"settings.refresh_countdown.title" = "PiP Refresh Countdown";
+"settings.refresh_countdown.auto" = "Auto (7s / 18s)";
+"settings.refresh_countdown.seconds" = "%d sec";
+"route.action.reverse" = "Reverse Route";
+"settings.proxy_rules.title" = "Anti-Snapback Proxy Rules";
+"settings.proxy_rules.subtitle" = "Safe gs-loc rules for Surge / Shadowrocket / Loon";
+"settings.shortcuts.route_summary" = "Pick a saved route and start trajectory simulation directly";
+"settings.shortcuts.coord_summary" = "Pass custom latitude/longitude (WGS-84 or GCJ-02) from automations";
+
+"proxy_rules.title" = "Anti-Snapback Rules";
+"proxy_rules.intro.title" = "Stabilize Long-Distance Locks (>15 km)";
+"proxy_rules.intro.body" = "Blocking Apple's gs-loc Wi-Fi/Cell verification endpoints prevents distant coordinates from snapping back without toggling Airplane Mode.";
+"proxy_rules.format.header" = "Rule Format";
+"proxy_rules.format.label" = "Proxy App";
+"proxy_rules.copy" = "Copy Rules";
+"proxy_rules.copied" = "Copied to Clipboard";
+"proxy_rules.export_file" = "Export Module / Plugin File";
+"proxy_rules.warning.footer" = "Only blocks gs-loc.apple.com and gs-loc-cn.apple.com. Do NOT blanket-block ls.apple.com, or Apple Maps tiles, search, and road routing will stop working.";
+
+/* Places Search, Grouping & Full Editor */
+"places.search.placeholder" = "Search saved places, groups, or routes";
+"places.search.empty" = "No matching items";
+"places.group.all" = "All";
+"places.group.ungrouped" = "Ungrouped";
+"places.action.edit" = "Edit";
+"places.edit.title" = "Edit Saved Place";
+"places.edit.section.basic" = "Details & Group";
+"places.edit.group.placeholder" = "Group tag (optional, e.g. Work / Run / Game)";
+"places.edit.note.placeholder" = "Note (optional)";
+"places.edit.address.placeholder" = "Address / Subtitle";
+"places.action.copy_coords" = "Copy Coordinates";
+"places.action.locate" = "Select Place";
+"places.action.add_waypoint" = "Add as Waypoint";
+"places.action.load_route" = "Load Route";
+"places.action.add_favorite" = "Save to Places";
+"places.saved_badge" = "Saved";
+"places.active_badge" = "Active";
+"places.gpx.import_subtitle" = "Import GPX 1.0 / 1.1 tracks or waypoints";
+
+/* Extended App Intents */
+"intent.error.invalid_coordinate" = "Invalid coordinates. Latitude must be -90~90 and longitude -180~180.";
+"intent.error.route_not_found" = "Saved route not found. Please save a route in Waymark first.";
+"intent.entity.route" = "Saved Route";
+"intent.param.route" = "Saved Route";
+"intent.param.show_refresh_guide" = "Show PiP Refresh Guide";
+"intent.param.latitude" = "Latitude";
+"intent.param.longitude" = "Longitude";
+"intent.param.altitude" = "Altitude (m)";
+"intent.param.place_name" = "Place Name";
+"intent.param.is_gcj02" = "Input is GCJ-02 (China Maps)";
+"intent.prompt.choose_route" = "Which saved route would you like to simulate?";
+"intent.start_route.title" = "Start Saved Route";
+"intent.start_route.desc" = "Start trajectory simulation along a saved route, with optional PiP refresh guide and jump to Location Services.";
+"intent.start_route.short" = "Start Route";
+"Start route ${route}" = "Start route ${route}";
+"intent.start_coord.title" = "Start Location at Coordinates";
+"intent.start_coord.desc" = "Inject virtual GPS at custom latitude and longitude (supports WGS-84 and GCJ-02), ideal for Shortcuts and NFC automations.";
+"Locate at (${latitude}, ${longitude})" = "Locate at (${latitude}, ${longitude})";
+
+/* DVT UI */
+"ui.connection" = "Connection";
+"ui.favorite" = "Add to Favorites";
+"ui.unfavorite" = "Remove from Favorites";
+"ui.copyPlace" = "Copy Place and Coordinates";
+"ui.more" = "More";
+"ui.copyLogs" = "Copy All Logs";
+"ui.clearLogs" = "Clear Logs";
+"ui.flagYes" = "Yes";
+"ui.flagNo" = "No";
+"ui.noResult" = "No Matching Events";

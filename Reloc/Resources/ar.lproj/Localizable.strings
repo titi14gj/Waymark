@@ -1,0 +1,460 @@
+/* Tabs & Common */
+"tab.location" = "الموقع";
+"tab.settings" = "الإعدادات";
+"tab.logs" = "السجلات";
+"common.alert.title" = "تنبيه";
+"common.ok" = "موافق";
+"common.cancel" = "إلغاء";
+"common.close" = "إغلاق";
+"common.save" = "حفظ";
+"common.apply" = "تطبيق";
+"common.delete" = "حذف";
+"common.rename" = "إعادة التسمية";
+"common.clear" = "مسح";
+"common.retry" = "إعادة المحاولة";
+"common.stop" = "إيقاف";
+"common.restore" = "استئناف";
+"common.enable" = "فتح الإعدادات";
+
+/* Appearance, Map Sources & Styles */
+"appearance.system" = "متابعة النظام";
+"appearance.light" = "فاتح";
+"appearance.dark" = "داكن";
+
+"map.source.apple" = "خرائط Apple (الافتراضي)";
+"map.source.esri_street" = "الشوارع العالمية (Esri · WGS-84)";
+"map.source.osm" = "OpenStreetMap (مفتوحة · WGS-84)";
+"map.source.esri_satellite" = "الأقمار الصناعية العالمية (Esri · WGS-84)";
+
+"map.source.apple.short" = "خرائط Apple";
+"map.source.esri_street.short" = "شوارع عالمية";
+"map.source.osm.short" = "OSM";
+"map.source.esri_satellite.short" = "أقمار صناعية";
+
+"map.style.standard" = "قياسي";
+"map.style.satellite" = "أقمار صناعية";
+"map.style.hybrid" = "مختلط";
+
+/* Settings */
+"settings.title" = "الإعدادات";
+"settings.section.location" = "خيارات الموقع";
+"settings.nmea_interval" = "فترة NMEA · %.1f ث";
+"settings.duration" = "مدة الجلسة";
+"settings.duration.continuous" = "مستمر";
+"settings.duration.seconds" = "%d ثانية";
+"settings.duration.hours" = "%d ساعة";
+"settings.gcj02" = "إزاحة GCJ-02 للصين البرية";
+"settings.micro_jitter" = "الاهتزاز الدقيق (±0.6 متر انجراف GPS)";
+"settings.dynamic_island.title" = "مؤشر الجزيرة الديناميكية";
+"settings.dynamic_island.on_hint" = "يعرض شريط الموقع الأزرق في الجزيرة الديناميكية / شريط الحالة";
+"settings.dynamic_island.off_ready" = "مخفي (موقع الخلفية الصامت نشط)";
+"settings.dynamic_island.off_need_always" = "يتطلب ضبط صلاحية الموقع على \"دائمًا\" للإخفاء";
+"settings.background_mode.title" = "وضع الخلفية";
+"settings.background_mode.always" = "الموقع الأصلي النشط (بدون صوت)";
+"settings.background_mode.upgrade_hint" = "اضبط صلاحية الموقع على \"دائمًا\" لأفضل استقرار طويل الأمد";
+"settings.background_mode.action" = "الإعدادات";
+"settings.background_mode.footer" = "يعمل على وضع الموقع الخلفي الأصلي لنظام iOS دون أي تشغيل صامت للصوت أو تعارضات في جلسات الصوت. للجلسات الممتدة بشاشة مقفلة، اضبط صلاحية موقع Waymark على \"دائمًا\" في إعدادات iOS.";
+"settings.section.appearance" = "الخريطة والمظهر";
+"settings.appearance" = "المظهر";
+"settings.language" = "اللغة";
+"settings.language.system" = "متابعة النظام";
+"settings.map_source" = "مصدر الخريطة";
+"settings.apple_map_style" = "نمط خرائط Apple";
+"settings.appearance.footer" = "يستخدم خرائط Apple (MapKit) افتراضيًا. بدّل إلى الشوارع العالمية أو OpenStreetMap أو الأقمار الصناعية العالمية للحصول على بلاطات WGS-84 الدولية الخالصة.";
+"settings.section.shortcuts" = "الاختصارات";
+"settings.shortcuts.start_summary" = "اختر المفضلة ← ابدأ GPS ← انتقل إلى خدمات الموقع لمسح الذاكرة المؤقتة";
+"settings.shortcuts.stop_summary" = "أوقف GPS ← ألحق مؤقت PiP 7 ثوانٍ وانتقل إلى خدمات الموقع لـ GPS الحقيقي";
+"settings.shortcuts.open_app" = "فتح اختصارات Apple";
+"settings.shortcuts.copy_prefs_title" = "نسخ الرابط المعمّق لخدمات الموقع";
+"settings.shortcuts.copied" = "تم النسخ";
+"settings.shortcuts.footer" = "ابحث عن Waymark في تطبيق الاختصارات لإضافة هذين الإجراءين. لاستخدام إجراء فتح الرابط الخاص بالاختصارات بدلاً من ذلك، مرّر prefs:root=Privacy&path=LOCATION بعد بدء الموقع الافتراضي.";
+
+/* Map Picker */
+"map.search.placeholder" = "ابحث عن مكان أو خط العرض، خط الطول";
+"map.search.clear" = "مسح البحث";
+"map.search.manual" = "إدخال الإحداثيات يدويًا";
+"map.menu.source" = "مصدر الخريطة";
+"map.menu.style" = "نمط خرائط Apple";
+"map.menu.coordinates" = "الإحداثيات";
+"map.menu.manual_input" = "إدخال الإحداثيات";
+"map.pin.active" = "الموقع النشط";
+"map.pin.pending" = "الموقع المعلق";
+"map.unknown_place" = "مكان غير معروف";
+"map.selected_place" = "الموقع المحدد";
+"map.geocoding" = "جارٍ تحليل العنوان…";
+"map.wgs84_coord" = "إحداثيات WGS-84";
+
+"map.status.confirmed" = "GPS الإكسسوار نشط ✓";
+"map.status.pending_refresh" = "يلزم التحديث · ACK %d";
+"map.status.switching" = "جارٍ قفل GPS · ACK %d";
+"map.status.auth_refresh" = "تمت المصادقة · يلزم التحديث";
+"map.status.auth_waking" = "تمت المصادقة · جارٍ الاشتراك…";
+"map.status.connecting" = "جارٍ بدء الموقع…";
+"map.status.idle" = "جاهز · اختر نقطة";
+
+"map.altitude.resolving" = "جارٍ حساب الارتفاع…";
+"map.altitude.value" = "الارتفاع %.1f م";
+
+"map.interrupted.title" = "انقطعت الجلسة السابقة";
+"map.interrupted.subtitle" = "استئناف الموقع الأخير: %@";
+
+"map.stop_confirm.title" = "إيقاف المحاكاة واستعادة الموقع الحقيقي؟";
+"map.stop_confirm.button" = "إيقاف واستعادة";
+"map.stop_confirm.message" = "بعد الإيقاف، سيعود iOS إلى موقع GPS الحقيقي لجهازك.";
+
+"map.permission.denied" = "صلاحية الموقع معطلة؛ لا يمكن تفعيل اشتراك الإكسسوار.";
+"map.permission.reduced" = "الموقع الدقيق معطل؛ قد يفشل GPS الإكسسوار في القفل أو ينجرف.";
+"map.restored.notice" = "تمت استعادة موقع GPS الحقيقي للجهاز";
+"map.last_error" = "آخر خطأ: %@";
+
+"map.button.update_location" = "تحديث إلى هنا";
+"map.button.stop_restore" = "إيقاف واستعادة";
+"map.button.start" = "بدء الموقع";
+
+"map.restore.banner.stale" = "انقطع الإكسسوار، لكن iOS لا يزال يخزّن الموقع السابق مؤقتًا (شائع داخل المباني). انقر أدناه للتحديث بنقرة واحدة لاستعادة GPS الحقيقي.";
+"map.restore.banner.button" = "تحديث خدمات الموقع بنقرة واحدة (استعادة)";
+"map.restore.banner.working" = "قطع الاتصال وإلغاء NMEA المُرسَل. جارٍ إيقاظ GPS الداخلي…";
+"map.restore.banner.refresh_now" = "تحديث الآن";
+
+"map.live.confirmed.title" = "GPS الإكسسوار نشط";
+"map.live.confirmed.subtitle" = "تم التحقق من المصدر الخارجي (isProducedByAccessory = true). آمن التبديل بين التطبيقات.";
+"map.live.waiting_sub.detail" = "نجحت مصادقة MFi، لكن iOS لم يشترك في GPS الإكسسوار بعد. انقر أدناه للتحديث بنقرة واحدة (مع مؤقت PiP 7 ثوانٍ).";
+"map.live.pending_lock.detail" = "متصل بـ NMEA، لكن iOS لا يزال يحتفظ بموقعه المؤقت. انقر أدناه للتحديث بنقرة واحدة (مع مؤقت PiP 7 ثوانٍ).";
+"map.live.pending_lock.distant_detail" = "الهدف يبعد أكثر من 15 كم عن موقعك الحقيقي ومحجوب بواسطة فلترة Wi-Fi/شبكة iOS (CLNmeaScreener). انقر على التحديث أدناه؛ عند استخدام وضع الطيران، أوقف Wi-Fi تمامًا من الإعدادات ← Wi-Fi (مركز التحكم لا يزال يمسح)، أو استخدم قواعد منع الارتداد.";
+"map.live.refresh_button" = "تحديث خدمات الموقع بنقرة واحدة (دليل PiP)";
+"map.live.connecting" = "جارٍ إنشاء قناة الإكسسوار المحلية ومصادقة MFi…";
+"map.live.waking_sub" = "تمت المصادقة. جارٍ إيقاظ اشتراك GPS الإكسسوار…";
+"map.live.injecting" = "جارٍ بث NMEA بمعدل عالٍ، في انتظار قفل النظام…";
+"map.live.force_refresh" = "تحديث";
+
+"map.search.error.not_found" = "لم يُعثر على أماكن مطابقة. جرب كلمة بحث أخرى.";
+"map.search.error.throttled" = "عمليات بحث كثيرة جدًا. الرجاء المحاولة مجددًا بعد قليل.";
+"map.search.error.network" = "فشل البحث. يرجى التحقق من اتصال الشبكة.";
+
+/* Places Sheet */
+"places.title" = "المحفوظات والمسارات";
+"places.picker" = "الفئة";
+"places.tab.favorites" = "الأماكن (%d)";
+"places.tab.routes" = "المسارات (%d)";
+"places.tab.recents" = "الأخيرة (%d)";
+"places.save_current.header" = "حفظ الموقع المحدد";
+"places.name.placeholder" = "أدخل الاسم";
+"places.favorites.header" = "الأماكن المحفوظة";
+"places.favorites.empty" = "لا توجد أماكن محفوظة بعد";
+"places.routes.save_current" = "حفظ المسار الحالي";
+"places.routes.header" = "المسارات المحفوظة";
+"places.routes.empty" = "لا توجد مسارات محفوظة بعد. خطط مسارًا وانقر على أيقونة الإشارة المرجعية للحفظ.";
+"places.routes.running_hint" = "المحاكاة قيد التشغيل — انقر على أي مسار محفوظ للإيقاف والتبديل.";
+"places.routes.switch_confirm.title" = "إيقاف المحاكاة الحالية والتبديل؟";
+"places.routes.switch_confirm.action" = "إيقاف وتحميل";
+"places.routes.switch_confirm.message" = "سيؤدي هذا إلى إيقاف المحاكاة الحالية وتحميل المسار \"%@\".";
+"places.recents.header" = "المواقع الأخيرة (حتى 30)";
+"places.recents.empty" = "لا توجد مواقع أخيرة بعد";
+"places.rename.title" = "إعادة التسمية";
+"places.rename.placeholder" = "الاسم الجديد";
+
+/* Mode & Trajectory Simulation */
+"mode.fixed" = "تثبيت";
+"mode.route" = "مسار";
+"route.creation.road" = "طريق";
+"route.creation.freehand" = "يدوي";
+"route.freehand.banner" = "ارسم على الخريطة بإصبع واحد (أفلت قريبًا من البداية لإغلاق الحلقة)";
+"route.freehand.continue_banner" = "أكمل الرسم من نقطة النهاية الزرقاء (إصبعان للتحريك/التكبير؛ أعد للبداية الخضراء لإغلاق الحلقة)";
+"route.freehand.start_draw" = "رسم";
+"route.freehand.continue" = "متابعة";
+"route.freehand.redraw" = "إعادة الرسم";
+"route.freehand.stop_draw" = "إلغاء";
+"route.freehand.done" = "تم";
+"route.freehand.drawing_title" = "جارٍ رسم المسار اليدوي…";
+"route.freehand.drawn_distance" = "مرسوم %@";
+"route.freehand.drawing_subtitle" = "ارسم حلقتك أو مسارك على الخريطة؛ قرّب بإصبعين للتكبير";
+"route.freehand.continue_subtitle" = "واصل الرسم للوصل بالنهاية · إصبعان للتحريك/التكبير";
+"route.presets.manage" = "الكل";
+"route.freehand.empty_title" = "محاكاة المسار اليدوي";
+"route.freehand.empty_subtitle" = "مثالي للمضمار البيضاوي وحلقات الحديقة — انقر رسم للتخطيط على الخريطة";
+"route.freehand.ready_title" = "المسار اليدوي · %@";
+"route.freehand.ready_loop_title" = "الحلقة اليدوية · %@";
+"route.freehand.ready_subtitle" = "%@ · تقديري %@";
+"route.search.placeholder" = "ابحث لإضافة البداية أو التوقف أو الوجهة";
+"route.preset.walking" = "مشي";
+"route.preset.running" = "جري";
+"route.preset.cycling" = "دراجة";
+"route.preset.driving" = "قيادة";
+"route.loop.once" = "توقف عند النهاية";
+"route.loop.round_trip" = "ذهاب وإياب";
+"route.loop.closed" = "حلقة";
+"route.realistic.short" = "طبيعي";
+"route.speed.label" = "السرعة";
+"route.pace.label" = "الوتيرة المستهدفة";
+"route.pace.target_short" = "الهدف %@";
+"route.pace.sheet_title" = "ضبط الوتيرة بحرية";
+"route.speed.sheet_title" = "ضبط السرعة بحرية";
+"route.pace.custom_header" = "الوتيرة الدقيقة (لكل كم)";
+"route.pace.minutes" = "دقائق";
+"route.pace.seconds" = "ثوانٍ";
+"route.pace.presets_header" = "وتائر سريعة";
+"route.pace.kmh_header" = "إدخال السرعة مباشرة (كم/س)";
+"route.button.start" = "بدء محاكاة المسار";
+"route.button.pause" = "إيقاف مؤقت";
+"route.button.resume" = "استئناف";
+"route.pin.start" = "البداية";
+"route.pin.end" = "النهاية";
+"route.pin.via" = "توقف %d";
+"route.planning.calculating" = "جارٍ تخطيط المسار على الطرق…";
+"route.planning.empty_title" = "محاكاة مسار الطريق";
+"route.planning.empty_subtitle" = "انقر على الخريطة أو ابحث أعلاه لإضافة نقطتي البداية والنهاية";
+"route.planning.need_end_title" = "تم تحديد البداية · انقر على الخريطة للوجهة";
+"route.planning.start_selected" = "البداية: %@";
+"route.planning.ready_title" = "مسار الطريق · %@";
+"route.planning.ready_subtitle" = "%d توقفات · تقديري %@";
+"route.notice.straight_fallback" = "توجيه الطريق غير متاح هنا؛ تم الرجوع إلى الاستيفاء المستقيم";
+"route.notice.partial_fallback" = "بعض المقاطع رجعت إلى الاستيفاء المستقيم";
+"route.status.waiting_lock" = "في انتظار قفل نقطة البداية…";
+"route.status.waiting_relock" = "فُقد قفل النظام — الاحتفاظ بالموقع حتى إعادة القفل…";
+"route.status.moving" = "جارٍ محاكاة المسار";
+"route.status.moving_lap" = "جارٍ المحاكاة · الدورة %d";
+"route.status.paused" = "المسار موقوف مؤقتًا (الاحتفاظ بالموقع)";
+"route.status.completed" = "وصلت إلى الوجهة (احتفاظ)";
+"route.eta.done" = "وصلت";
+"route.save.title" = "حفظ المسار";
+"route.save.placeholder" = "اسم المسار";
+"route.save.message" = "يحفظ هندسة الطريق المخططة والإعداد المسبق والسرعة ووضع الحلقة.";
+
+/* GPX Import & Export */
+"gpx.action.import" = "استيراد ملف GPX";
+"gpx.action.import_short" = "استيراد GPX";
+"gpx.action.export" = "تصدير ملف GPX";
+"gpx.action.export_short" = "GPX";
+"gpx.error.unreadable" = "تعذّر قراءة ملف GPX المحدد.";
+"gpx.error.too_large" = "يتجاوز ملف GPX حد الحجم البالغ 20 ميجابايت.";
+"gpx.error.invalid_xml" = "صيغة XML لـ GPX غير صالحة: %@";
+"gpx.error.no_coordinates" = "لم يُعثر على إحداثيات صالحة في ملف GPX هذا.";
+"gpx.error.stop_session_first" = "أوقف محاكاة المسار النشطة قبل استيراد ملف GPX.";
+
+/* Backup & Migration (JSON) */
+"settings.section.backup" = "النسخ الاحتياطي والترحيل";
+"settings.backup.footer" = "صدّر جميع الأماكن والمسارات المحفوظة كنسخة احتياطية JSON لنقل الجهاز أو المشاركة. يدمج الاستيراد العناصر بأمان دون تكرار؛ يمكنك أيضًا استيراد مسارات GPX مباشرة هنا.";
+"backup.action.export" = "تصدير الأماكن والمسارات (JSON)";
+"backup.action.import" = "استيراد نسخة احتياطية (JSON)";
+"backup.action.import_any" = "استيراد نسخة احتياطية أو GPX";
+"backup.export.summary" = "%d أماكن · %d مسارات";
+"backup.import.subtitle" = "يدعم نسخ Reloc الاحتياطية JSON وملفات GPX";
+"backup.import.success" = "اكتمل الاستيراد: أُضيف %d مكان و%d مسار.";
+"backup.import.success_with_updates" = "اكتمل الاستيراد: أُضيف %d مكان و%d مسار (%d محدّث).";
+"backup.error.unreadable" = "تعذّر قراءة ملف النسخة الاحتياطية المحدد.";
+"backup.error.too_large" = "يتجاوز ملف النسخة الاحتياطية حد الحجم البالغ 20 ميجابايت.";
+"backup.error.invalid_format" = "صيغة JSON للنسخة الاحتياطية غير صالحة: %@";
+"backup.error.empty" = "لم يُعثر على أماكن أو مسارات صالحة في ملف النسخة الاحتياطية هذا.";
+"backup.error.nothing_to_export" = "لا توجد أماكن أو مسارات محفوظة للتصدير بعد.";
+
+/* Starter Favorites */
+"favorite.tokyo_station.name" = "محطة طوكيو";
+"favorite.tokyo_station.subtitle" = "مدينة شيودا، طوكيو، اليابان";
+"favorite.taipei_101.name" = "تايبيه 101";
+"favorite.taipei_101.subtitle" = "حي شينيي، تايبيه";
+
+/* Manual Coordinate Sheet */
+"manual.title" = "إدخال الإحداثيات";
+"manual.section.header" = "الإحداثيات والارتفاع";
+"manual.datum.label" = "نظام الإحداثيات";
+"manual.datum.wgs84" = "WGS-84 (GPS / عالمي)";
+"manual.datum.gcj02" = "GCJ-02 (خرائط الصين)";
+"manual.lat.placeholder" = "خط العرض (-90 ~ 90)";
+"manual.lon.placeholder" = "خط الطول (-180 ~ 180)";
+"manual.alt.placeholder" = "الارتفاع (م، اتركه فارغًا للارتفاع التلقائي)";
+"manual.footer.invalid" = "أدخل خط عرض صالحًا (-90 ~ 90)، وخط طول (-180 ~ 180)، وارتفاعًا (-500 ~ 50000 م).";
+"manual.footer.hint" = "معيار GPS العالمي WGS-84. اترك الارتفاع فارغًا لجلب ارتفاع التضاريس تلقائيًا.";
+"manual.footer.gcj02_hint" = "يحوّل إحداثيات الصين البرية GCJ-02 (Amap/Tencent) إلى WGS-84 تلقائيًا؛ تبقى الإحداثيات خارج الصين دون تغيير.";
+"manual.favorite.header" = "حفظ في المفضلة (اختياري)";
+"manual.favorite.placeholder" = "اسم المكان";
+
+/* Protocol Logs & Telemetry */
+"logs.title" = "البيانات والسجلات";
+"logs.category.all" = "الكل";
+"logs.category.nmea" = "DVT";
+"logs.category.errors" = "الأخطاء";
+"logs.events_count" = "%d حدث";
+"logs.empty.title" = "لا توجد أحداث بروتوكول";
+"logs.empty.subtitle" = "ابدأ جلسة موقع لفحص مصافحات iAP2 المباشرة وتدفقات NMEA.";
+"logs.search.prompt" = "تصفية الأحداث (مثل FFFA / acknowledged)";
+"logs.telemetry.title" = "بيانات CoreLocation المباشرة";
+"logs.telemetry.monitoring" = "قراءة مصدر الموقع المباشر المُبلَّغ عنه من iOS";
+"logs.telemetry.idle" = "التحقق مما إذا كان iOS يتعرف على GPS الخارجي";
+"logs.telemetry.start" = "مراقبة";
+"logs.telemetry.coords" = "خط العرض / خط الطول";
+"logs.telemetry.acc_alt" = "الدقة / الارتفاع";
+"logs.telemetry.simulated" = "محاكاة برمجية";
+"logs.telemetry.accessory" = "إكسسوار";
+"logs.telemetry.hint" = "انقر على \"مراقبة\" أعلاه لفحص علامات sourceInformation في iOS بشكل فوري.";
+
+/* PiP Location Refresh Guide */
+"pip.header" = "Waymark · تحديث الموقع";
+"pip.step_badge" = "الخطوة %d/3 · مباشر";
+"pip.preparing.headline" = "جارٍ تحضير تحديث الموقع…";
+"pip.preparing.subtitle" = "اتبع الدليل العائم لتبديل خدمات الموقع";
+"pip.step1.headline" = "① أوقف خدمات الموقع";
+"pip.step1.subtitle" = "يبدأ العد التنازلي لـ 7 ثوانٍ تلقائيًا عند الإيقاف";
+"pip.step1.subtitle_seconds" = "يبدأ العد التنازلي لـ %d ثانية تلقائيًا عند الإيقاف";
+"pip.step1.distant_subtitle_seconds" = "مؤقت تلقائي %d ثانية؛ للمسافات >15 كم تأكد من إيقاف Wi-Fi في الإعدادات";
+"pip.step1.restore.subtitle" = "يمسح ذاكرة الإكسسوار المؤقتة؛ يبدأ العد التنازلي لـ 7 ثوانٍ تلقائيًا";
+"pip.step2.headline" = "② جارٍ مسح ذاكرة الموقع المؤقتة للنظام";
+"pip.step2.restore.headline" = "② جارٍ مسح ذاكرة الإكسسوار المؤقتة";
+"pip.step2.subtitle" = "أبقِ خدمات الموقع مُوقفة حتى ينتهي المؤقت";
+"pip.step3.enable.headline" = "③ شغّل خدمات الموقع";
+"pip.step3.enable.subtitle" = "سيقفل Waymark GPS الإكسسوار تلقائيًا";
+"pip.step3.restore.subtitle" = "سيعود iOS إلى GPS الحقيقي فورًا";
+"pip.step3.reopened.headline" = "③ أُعيد تفعيل خدمات الموقع";
+"pip.step3.reopened.subtitle" = "جارٍ قفل GPS الإكسسوار، انتظر من 1 إلى 2 ثانية…";
+"pip.step3.subscribed.headline" = "③ تم الاشتراك في GPS الإكسسوار";
+"pip.step3.subscribed.subtitle" = "جارٍ قفل الإحداثيات المستهدفة، انتظر من 1 إلى 2 ثانية…";
+"pip.step3.retry_longer.headline" = "لا يزال يُقفل · أوقف مجددًا";
+"pip.step3.retry_longer.subtitle" = "أوقف خدمات الموقع مجددًا لمدة %d ثانية وتحقق من إيقاف Wi-Fi في الإعدادات";
+"pip.step3.restoring.headline" = "③ جارٍ الحصول على GPS الحقيقي…";
+"pip.step3.restoring.subtitle" = "أُعيد تفعيل خدمات الموقع، انتظر من 1 إلى 2 ثانية";
+"pip.countdown.seconds" = "%d ث";
+"pip.countdown.now" = "شغّل الآن!";
+"pip.finish.succeeded.headline" = "GPS الإكسسوار نشط";
+"pip.finish.succeeded.message" = "تم قفل \"%@\". آمن التبديل إلى أي تطبيق.";
+"pip.finish.restored.headline" = "تمت استعادة GPS الحقيقي";
+"pip.finish.restored.message" = "تم التبديل إلى GPS الجهاز. آمن التبديل بين التطبيقات.";
+"pip.finish.cancelled.headline" = "تم إلغاء تحديث الموقع";
+"pip.finish.stopped.message" = "توقفت جلسة الموقع";
+
+/* Errors */
+"error.mfi_unavailable" = "مكوّن مصادقة الإكسسوار المدمج غير متاح. يرجى إعادة تثبيت التطبيق.";
+"error.virtual.no_framework" = "تعذّر تحميل CoreAccessories على إصدار iOS هذا.";
+"error.virtual.no_client" = "لم يُعثر على ACCTransportClient متوافق مع إصدار iOS هذا.";
+"error.virtual.incompatible_abi" = "واجهة الإكسسوار الافتراضي غير متوافقة: %@";
+"error.virtual.socketpair" = "فشل socketpair الإكسسوار الافتراضي: %s";
+"error.virtual.create_conn" = "رفض النظام إنشاء اتصال الإكسسوار الافتراضي. تحقق من سجلات البروتوكول.";
+"error.virtual.create_endpoint" = "رفض النظام إنشاء أو نشر نقطة iAP2 الافتراضية.";
+"error.virtual.no_detection" = "لم تُعِد نقطة النهاية الافتراضية استجابة اكتشاف iAP2.";
+
+/* App Intents & Shortcuts */
+"intent.error.permission_denied" = "لا يملك Waymark صلاحية الموقع. افتح Waymark واضبط الوصول إلى الموقع على \"دائمًا\" في إعدادات iOS.";
+"intent.entity.favorite" = "مكان محفوظ";
+"intent.param.favorite" = "مكان محفوظ";
+"intent.param.auto_jump_settings" = "الانتقال التلقائي إلى خدمات الموقع";
+"intent.prompt.choose_favorite" = "أي مكان محفوظ تريد تحديد موقعه؟";
+
+"intent.start_favorite.title" = "بدء الموقع الافتراضي";
+"intent.start_favorite.desc" = "اختر مفضلة، وابدأ GPS الافتراضي، وشغّل مؤقت PiP للتحديث 7 ثوانٍ، وانتقل إلى خدمات موقع iOS لمسح الذاكرة المؤقتة (يُخرج أيضًا prefs: URL).";
+"intent.start_favorite.short" = "بدء الموقع";
+"Locate ${place} and refresh cache" = "تحديد موقع ${place} وتحديث الذاكرة المؤقتة";
+
+"intent.stop.title" = "إيقاف الموقع الافتراضي";
+"intent.stop.desc" = "افصل الإكسسوار الافتراضي، وشغّل مؤقت PiP للاستعادة 7 ثوانٍ، وانتقل مباشرة إلى خدمات موقع iOS لمسح الذاكرة المؤقتة المتبقية.";
+"intent.stop.short" = "إيقاف الموقع";
+"Stop virtual location and refresh cache" = "إيقاف الموقع الافتراضي وتحديث الذاكرة المؤقتة";
+
+/* Joystick (Free-Roam) */
+"mode.joystick" = "ذراع التحكم";
+"joystick.button.start" = "بدء وضع ذراع التحكم";
+"joystick.cruise.lock" = "قفل السير الثابت";
+"joystick.cruise.locked" = "سير ثابت";
+"joystick.cruise.unlock" = "إيقاف السير الثابت";
+"joystick.idle.title" = "ذراع التحكم · %@";
+"joystick.idle.subtitle" = "انقر على الخريطة لتحديد نقطة البداية، ثم ابدأ للتوجيه 360°";
+"joystick.speed.label" = "سرعة ذراع التحكم";
+"joystick.status.waiting_lock" = "في انتظار قفل نقطة البداية…";
+"joystick.status.cruising" = "سير ثابت بذراع التحكم (الاتجاه مقفول)";
+"joystick.status.moving" = "ذراع التحكم يتحرك";
+"joystick.status.ready" = "ذراع التحكم جاهز · اسحب للتحرك";
+
+/* Route Goals, Brief Stops & Mid-Route Start */
+"route.goal.none" = "غير محدود";
+"route.goal.distance" = "المسافة";
+"route.goal.laps" = "الدورات";
+"route.goal.title" = "هدف الإيقاف والتوقفات";
+"route.goal.mode.label" = "هدف الإيقاف التلقائي";
+"route.goal.section.header" = "شرط الإيقاف التلقائي";
+"route.goal.section.footer" = "يتوقف تلقائيًا ويحتفظ بالموقع عند بلوغ المسافة التراكمية المستهدفة أو عدد الدورات.";
+"route.goal.chip.none" = "الهدف: مُعطَّل";
+"route.goal.chip.distance" = "الهدف %.1f كم";
+"route.goal.chip.laps" = "الهدف %d دورات";
+"route.goal.distance.header" = "المسافة المستهدفة";
+"route.goal.distance.value" = "توقف عند %.1f كم";
+"route.goal.laps.header" = "عدد الدورات المستهدف";
+"route.goal.laps.value" = "توقف بعد %d دورات";
+"route.goal.laps.short" = "%d دورات";
+"route.goal.laps.once_hint" = "بدّل وضع الحلقة إلى ذهاب وإياب أو حلقة لأهداف متعددة الدورات.";
+"route.brief_stops.short" = "توقفات";
+"route.brief_stops.title" = "توقفات قصيرة واقعية";
+"route.brief_stops.subtitle" = "توقفات عرضية من 4 إلى 15 ثانية لمحاكاة إشارات المرور أو استراحات الشرب";
+"route.start_progress.label" = "البدء من";
+"route.status.brief_stop" = "توقف قصير (مرور / استراحة)…";
+"route.status.moving_lap_goal" = "جارٍ المحاكاة · الدورة %d/%d";
+
+/* Distant Location Warning & Anti-Snapback Proxy Rules */
+"map.distant.warning" = "%@ من GPS الحقيقي (>15 كم): يُنصح بتحديث أطول أو قواعد وكيل منع الارتداد.";
+"map.distant.rules_button" = "قواعد الوكيل";
+"settings.refresh_countdown.title" = "عداد تحديث PiP";
+"settings.refresh_countdown.auto" = "تلقائي (7 ث / 18 ث)";
+"settings.refresh_countdown.seconds" = "%d ثانية";
+"route.action.reverse" = "عكس المسار";
+"settings.proxy_rules.title" = "قواعد وكيل منع الارتداد";
+"settings.proxy_rules.subtitle" = "قواعد gs-loc آمنة لـ Surge / Shadowrocket / Loon";
+"settings.shortcuts.route_summary" = "اختر مسارًا محفوظًا وابدأ محاكاة المسار مباشرة";
+"settings.shortcuts.coord_summary" = "مرّر خط عرض/طول مخصص (WGS-84 أو GCJ-02) من الأتمتة";
+
+"proxy_rules.title" = "قواعد منع الارتداد";
+"proxy_rules.intro.title" = "استقرار الأقفال بعيدة المدى (>15 كم)";
+"proxy_rules.intro.body" = "حجب نقاط التحقق من Wi-Fi/الشبكة الخاصة بـ Apple gs-loc يمنع الإحداثيات البعيدة من الارتداد دون تبديل وضع الطيران.";
+"proxy_rules.format.header" = "تنسيق القاعدة";
+"proxy_rules.format.label" = "تطبيق الوكيل";
+"proxy_rules.copy" = "نسخ القواعد";
+"proxy_rules.copied" = "تم النسخ إلى الحافظة";
+"proxy_rules.export_file" = "تصدير ملف الوحدة / الإضافة";
+"proxy_rules.warning.footer" = "يحجب فقط gs-loc.apple.com وgs-loc-cn.apple.com. لا تحجب ls.apple.com بشكل شامل، وإلا ستتوقف بلاطات خرائط Apple والبحث وتوجيه الطرق.";
+
+/* Places Search, Grouping & Full Editor */
+"places.search.placeholder" = "ابحث في الأماكن والمجموعات والمسارات المحفوظة";
+"places.search.empty" = "لا توجد عناصر مطابقة";
+"places.group.all" = "الكل";
+"places.group.ungrouped" = "بدون مجموعة";
+"places.action.edit" = "تعديل";
+"places.edit.title" = "تعديل المكان المحفوظ";
+"places.edit.section.basic" = "التفاصيل والمجموعة";
+"places.edit.group.placeholder" = "وسم المجموعة (اختياري، مثل العمل / الجري / الألعاب)";
+"places.edit.note.placeholder" = "ملاحظة (اختيارية)";
+"places.edit.address.placeholder" = "العنوان / النص الفرعي";
+"places.action.copy_coords" = "نسخ الإحداثيات";
+"places.action.locate" = "تحديد المكان";
+"places.action.add_waypoint" = "إضافة كنقطة مرور";
+"places.action.load_route" = "تحميل المسار";
+"places.action.add_favorite" = "حفظ في الأماكن";
+"places.saved_badge" = "محفوظ";
+"places.active_badge" = "نشط";
+"places.gpx.import_subtitle" = "استيراد مسارات أو نقاط مسار GPX 1.0 / 1.1";
+
+/* Extended App Intents */
+"intent.error.invalid_coordinate" = "إحداثيات غير صالحة. يجب أن يكون خط العرض بين -90 و90 وخط الطول بين -180 و180.";
+"intent.error.route_not_found" = "لم يُعثر على المسار المحفوظ. يرجى حفظ مسار في Waymark أولاً.";
+"intent.entity.route" = "مسار محفوظ";
+"intent.param.route" = "مسار محفوظ";
+"intent.param.show_refresh_guide" = "إظهار دليل تحديث PiP";
+"intent.param.latitude" = "خط العرض";
+"intent.param.longitude" = "خط الطول";
+"intent.param.altitude" = "الارتفاع (م)";
+"intent.param.place_name" = "اسم المكان";
+"intent.param.is_gcj02" = "الإدخال بنظام GCJ-02 (خرائط الصين)";
+"intent.prompt.choose_route" = "أي مسار محفوظ تريد محاكاته؟";
+"intent.start_route.title" = "بدء المسار المحفوظ";
+"intent.start_route.desc" = "ابدأ محاكاة المسار على طول مسار محفوظ، مع دليل تحديث PiP الاختياري والانتقال إلى خدمات الموقع.";
+"intent.start_route.short" = "بدء المسار";
+"Start route ${route}" = "بدء المسار ${route}";
+"intent.start_coord.title" = "بدء الموقع عند الإحداثيات";
+"intent.start_coord.desc" = "حقن GPS افتراضي عند خط عرض وطول مخصصين (يدعم WGS-84 وGCJ-02)، مثالي لاختصارات وأتمتة NFC.";
+"Locate at (${latitude}, ${longitude})" = "تحديد الموقع عند (${latitude}, ${longitude})";
+
+/* DVT UI */
+"ui.connection" = "الاتصال";
+"ui.favorite" = "إضافة إلى المفضلة";
+"ui.unfavorite" = "إزالة من المفضلة";
+"ui.copyPlace" = "نسخ المكان والإحداثيات";
+"ui.more" = "المزيد";
+"ui.copyLogs" = "نسخ السجل";
+"ui.clearLogs" = "مسح السجل";
+"ui.flagYes" = "نعم";
+"ui.flagNo" = "لا";
+"ui.noResult" = "لا توجد نتائج";

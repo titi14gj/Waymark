@@ -1,0 +1,4 @@
+"NSLocationWhenInUseUsageDescription" = "Used during location injection to keep Waymark running in the background and trigger system Location Services subscription.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Used during location injection to keep Waymark active in the background and prevent system suspension from dropping the simulated location.";
+
+"CFBundleDisplayName" = "Waymark";

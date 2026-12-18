@@ -1,0 +1,4 @@
+"NSLocationWhenInUseUsageDescription" = "يُستخدم أثناء حقن الموقع للحفاظ على تشغيل Waymark في الخلفية وتفعيل اشتراك خدمات الموقع من النظام.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "يُستخدم أثناء حقن الموقع للحفاظ على نشاط Waymark في الخلفية ومنع تعليق النظام من إسقاط الموقع المحاكى.";
+
+"CFBundleDisplayName" = "Waymark";
